@@ -1,0 +1,219 @@
+:root {
+  --primary-color: #2c3e50;
+  --secondary-color: #4a69bd;
+  --cpu-url: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='currentColor' viewBox='0 0 16 16'%3E%3Cpath d='M5 0a.5.5 0 0 1 .5.5V2h1V.5a.5.5 0 0 1 1 0V2h1V.5a.5.5 0 0 1 1 0V2h1V.5a.5.5 0 0 1 1 0V2A2.5 2.5 0 0 1 14 4.5h1.5a.5.5 0 0 1 0 1H14v1h1.5a.5.5 0 0 1 0 1H14v1h1.5a.5.5 0 0 1 0 1H14v1h1.5a.5.5 0 0 1 0 1H14a2.5 2.5 0 0 1-2.5 2.5v1.5a.5.5 0 0 1-1 0V14h-1v1.5a.5.5 0 0 1-1 0V14h-1v1.5a.5.5 0 0 1-1 0V14h-1v1.5a.5.5 0 0 1-1 0V14A2.5 2.5 0 0 1 2 11.5H.5a.5.5 0 0 1 0-1H2v-1H.5a.5.5 0 0 1 0-1H2v-1H.5a.5.5 0 0 1 0-1H2v-1H.5a.5.5 0 0 1 0-1H2A2.5 2.5 0 0 1 4.5 2V.5A.5.5 0 0 1 5 0m-.5 3A1.5 1.5 0 0 0 3 4.5v7A1.5 1.5 0 0 0 4.5 13h7a1.5 1.5 0 0 0 1.5-1.5v-7A1.5 1.5 0 0 0 11.5 3zM5 6.5A1.5 1.5 0 0 1 6.5 5h3A1.5 1.5 0 0 1 11 6.5v3A1.5 1.5 0 0 1 9.5 11h-3A1.5 1.5 0 0 1 5 9.5zM6.5 6a.5.5 0 0 0-.5.5v3a.5.5 0 0 0 .5.5h3a.5.5 0 0 0 .5-.5v-3a.5.5 0 0 0-.5-.5z'/%3E%3C/svg%3E"); /* ваша SVG в base64 */
+  --gpu-url: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='currentColor' viewBox='0 0 16 16'%3E%3Cpath d='M4 8a1.5 1.5 0 1 1 3 0 1.5 1.5 0 0 1-3 0m7.5-1.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3'/%3E%3Cpath d='M0 1.5A.5.5 0 0 1 .5 1h1a.5.5 0 0 1 .5.5V4h13.5a.5.5 0 0 1 .5.5v7a.5.5 0 0 1-.5.5H2v2.5a.5.5 0 0 1-1 0V2H.5a.5.5 0 0 1-.5-.5m5.5 4a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5M9 8a2.5 2.5 0 1 0 5 0 2.5 2.5 0 0 0-5 0'/%3E%3Cpath d='M3 12.5h3.5v1a.5.5 0 0 1-.5.5H3.5a.5.5 0 0 1-.5-.5zm4 1v-1h4v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5'/%3E%3C/svg%3E");
+  --motherboard-url: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='currentColor' viewBox='0 0 16 16'%3E%3Cpath d='M11.5 2a.5.5 0 0 1 .5.5v7a.5.5 0 0 1-1 0v-7a.5.5 0 0 1 .5-.5m2 0a.5.5 0 0 1 .5.5v7a.5.5 0 0 1-1 0v-7a.5.5 0 0 1 .5-.5m-10 8a.5.5 0 0 0 0 1h6a.5.5 0 0 0 0-1zm0 2a.5.5 0 0 0 0 1h6a.5.5 0 0 0 0-1zM5 3a1 1 0 0 0-1 1h-.5a.5.5 0 0 0 0 1H4v1h-.5a.5.5 0 0 0 0 1H4a1 1 0 0 0 1 1v.5a.5.5 0 0 0 1 0V8h1v.5a.5.5 0 0 0 1 0V8a1 1 0 0 0 1-1h.5a.5.5 0 0 0 0-1H9V5h.5a.5.5 0 0 0 0-1H9a1 1 0 0 0-1-1v-.5a.5.5 0 0 0-1 0V3H6v-.5a.5.5 0 0 0-1 0zm0 1h3v3H5zm6.5 7a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h2a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5z'/%3E%3Cpath d='M1 2a2 2 0 0 1 2-2h11a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2v-2H.5a.5.5 0 0 1-.5-.5v-1A.5.5 0 0 1 .5 9H1V8H.5a.5.5 0 0 1-.5-.5v-1A.5.5 0 0 1 .5 6H1V5H.5a.5.5 0 0 1-.5-.5v-2A.5.5 0 0 1 .5 2zm1 11a1 1 0 0 0 1 1h11a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1z'/%3E%3C/svg%3E");
+  --ram-url: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='currentColor' viewBox='0 0 16 16'%3E%3Cpath d='M1 3a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h4.586a1 1 0 0 0 .707-.293l.353-.353a.5.5 0 0 1 .708 0l.353.353a1 1 0 0 0 .707.293H15a1 1 0 0 0 1-1V4a1 1 0 0 0-1-1zm.5 1h3a.5.5 0 0 1 .5.5v4a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-4a.5.5 0 0 1 .5-.5m5 0h3a.5.5 0 0 1 .5.5v4a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-4a.5.5 0 0 1 .5-.5m4.5.5a.5.5 0 0 1 .5-.5h3a.5.5 0 0 1 .5.5v4a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5zM2 10v2H1v-2zm2 0v2H3v-2zm2 0v2H5v-2zm3 0v2H8v-2zm2 0v2h-1v-2zm2 0v2h-1v-2zm2 0v2h-1v-2z'/%3E%3C/svg%3E");
+  --powerblock-url:  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='currentColor' viewBox='0 0 16 16'%3E%3Cpath d='M6 0a.5.5 0 0 1 .5.5V3h3V.5a.5.5 0 0 1 1 0V3h1a.5.5 0 0 1 .5.5v3A3.5 3.5 0 0 1 8.5 10c-.002.434-.01.845-.04 1.22-.041.514-.126 1.003-.317 1.424a2.08 2.08 0 0 1-.97 1.028C6.725 13.9 6.169 14 5.5 14c-.998 0-1.61.33-1.974.718A1.92 1.92 0 0 0 3 16H2c0-.616.232-1.367.797-1.968C3.374 13.42 4.261 13 5.5 13c.581 0 .962-.088 1.218-.219.241-.123.4-.3.514-.55.121-.266.193-.621.23-1.09.027-.34.035-.718.037-1.141A3.5 3.5 0 0 1 4 6.5v-3a.5.5 0 0 1 .5-.5h1V.5A.5.5 0 0 1 6 0M5 4v2.5A2.5 2.5 0 0 0 7.5 9h1A2.5 2.5 0 0 0 11 6.5V4z'/%3E%3C/svg%3E");
+}
+.component-section {
+    position: relative;
+    overflow: hidden;
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: var(--border-radius);
+    margin: 20px 10%;
+    transition: all 0.3s ease;
+    border: 1px solid transparent;
+}
+
+/* .component-section:hover {
+    border: 1px solid rgba(74, 105, 189, 0.2);
+    box-shadow: 
+        0 0 0 1px rgba(255, 255, 255, 0.8),
+        0 4px 12px rgba(0, 0, 0, 0.1);
+} */
+
+/* @keyframes simple-float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-125px);
+    }
+} */
+
+.wiki-path{
+  d: path("M599.016 0h62.116v218.902c0 12.535-7.688 23.846-19.065 28.738-3.999 1.53-7.996 2.447-11.993 2.447-7.995 0-15.376-3.975-22.141-9.173L400.369 91.719V250.086h-62.116V31.184c0-12.535 7.688-24.152 19.065-28.738 11.686-4.892 23.677-0.611 33.825 6.726l207.566 149.502V0H599.016zM976.938 116.788c-7.074-7.032-15.684-12.84-24.909-16.815-9.532-3.974-19.988-6.114-30.443-6.114H755.228c-8.918 0-15.991-7.337-15.991-15.898 0-8.56 7.381-15.898 15.991-15.898h197.109c17.22 0 31.057-13.758 31.057-30.879C983.394 14.063 969.557 0 952.337 0H755.228c-10.456 0-20.911 2.14-30.444 6.115-9.225 3.974-17.835 9.477-24.908 16.815-7.072 7.032-12.915 15.592-16.912 24.764-3.999 9.478-6.151 19.872-6.151 30.267s2.152 20.79 6.151 30.267c3.997 9.171 9.533 17.733 16.912 24.764 7.072 7.031 15.683 12.84 24.908 16.815 9.533 3.974 19.988 6.115 30.444 6.115h166.358c8.918 0 15.991 7.032 15.991 15.897 0 8.866-7.073 15.898-15.991 15.898H707.871c-17.219 0-31.058 13.758-31.058 30.878s13.839 30.878 31.058 30.878h213.715c10.455 0 20.911-2.138 30.443-6.114 9.225-3.975 17.835-9.478 24.909-16.814 7.071-7.032 12.914-15.592 16.912-24.765C997.848 192.302 1000 181.909 1000 171.514c0-10.395-2.152-20.79-6.15-30.267-3.997-9.172-9.533-17.732-16.912-24.764zM323.494 125.043c0 69.093-56.273 125.042-125.77 125.042H51.046H22.755H0V125.043V0h197.723c69.497 0 125.771 55.948 125.771 125.043zM260.763 125.043c0-16.816-6.458-32.408-18.45-44.331-11.993-11.923-27.676-18.344-44.59-18.344H62.423v62.675v62.674h134.993c16.913 0 32.595-6.42 44.589-18.344 11.991-11.924 18.449-27.516 18.449-44.331z");
+}
+
+.dns-path{
+    d: path("m15.562 19.478-3.07-7.238q-.258.51-1.652 3.182t-2.068 4.057c-.051.006-.11.009-.17.009-.041 0-.082-.002-.122-.005h.005c-.019.001-.04.001-.062.001-.075 0-.15-.006-.222-.018l.008.001q-.854-2.01-2.662-6.114t-2.704-6.209c-.193-.428-.425-.796-.699-1.128l.007.008c-.315-.396-.669-.741-1.063-1.035l-.015-.011c-.287-.248-.653-.411-1.055-.447l-.007-.001q0-.052-.005-.25t-.005-.282h6.073v.521c-.301.018-.582.077-.846.173l.021-.007c-.275.092-.508.246-.692.447l-.001.001c-.104.103-.168.246-.168.403 0 .096.024.187.066.266l-.002-.003q.271.614 2.255 5.2t2.453 5.626q.32-.635 1.458-2.776t1.364-2.578q-.198-.406-1.313-2.926t-1.416-3.073q-.396-.72-2.094-.74v-.523l5.343.01v.49c-.012 0-.026 0-.04 0-.345 0-.667.096-.942.263l.008-.005q-.349.24-.13.72.344.73.906 1.974t.895 1.953q1.146-2.229 1.802-3.781.25-.573-.103-.826c-.34-.178-.742-.282-1.169-.282-.061 0-.121.002-.181.006h.008c.007-.065.011-.14.011-.216 0-.015 0-.03 0-.045v.002-.25q.666 0 1.776-.005l2.834-.015v.51c-.457.016-.882.142-1.253.351l.014-.007c-.382.203-.697.486-.931.828l-.006.009-2.219 4.604q.135.344 1.328 3.021t1.266 2.854l4.594-10.593c-.103-.271-.282-.494-.511-.648l-.005-.003c-.193-.143-.419-.256-.663-.324l-.015-.004c-.17-.043-.369-.071-.572-.08h-.006v-.524l4.792.042.01.021-.01.458c-.965.014-1.782.633-2.089 1.495l-.005.016q-5.482 12.666-5.824 13.447");
+}
+
+.bg-cpu,.bg-gpu,.bg-mother,.bg-ram,.bg-power {
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    opacity: 0.1;
+    background-repeat: no-repeat;
+    background-size: contain;
+    /* animation: simple-float 20s ease-in-out infinite; */
+}
+
+.bg-cpu {
+    background-image: var(--cpu-url);
+}
+
+.bg-gpu {
+    background-image: var(--gpu-url);
+}
+.bg-mother {
+    background-image: var(--motherboard-url);
+}
+.bg-ram {
+    background-image: var(--ram-url);
+}
+.bg-power {
+    background-image: var(--powerblock-url);
+}
+
+.bg-cpu-2 { top: 65%; right: 20%;}
+.bg-cpu-3 { top: 35%; right: 30%;}
+
+.bg-gpu-2 { top: 65%; right: 20%;}
+.bg-gpu-3 { top: 35%; right: 30%;}
+
+.bg-mother-2 { top: 65%; right: 20%;}
+.bg-mother-3 { top: 35%; right: 30%;}
+
+.bg-ram-2 { top: 65%; right: 20%;}
+.bg-ram-3 { top: 35%; right: 30%;}
+
+.bg-power-2 { top: 65%; right: 20%;}
+.bg-power-3 { top: 35%; right: 30%;}
+
+.cpu-content {
+    position: relative;
+    z-index: 1;
+}
+
+.proc3d {
+    width: 400px;
+    height: 400px;
+}
+.card3d {
+    width: 430px;
+    height: 400px;
+}
+.mother3d{
+    width: 350px;
+    height: 400px;
+}
+
+.ram3d{
+    width: 400px;
+    height: 350px;
+}
+
+.powerblock3d{
+    width: 400px;
+    height: 400px;
+}
+
+.component-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px 10px;
+    margin-top: 10px; /* чтобы не перекрывался фиксированным хедером */
+}
+
+.component-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 120px;
+    height: 120px;
+    background-color: var(--bg-light);
+    border-radius: var(--border-radius);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-decoration: none;
+    color: var(--text-color);
+    font-weight: 500;
+    transition: transform 0.3s, box-shadow 0.3s;
+    position: relative;
+}
+
+.component-btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.component-btn .icon {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 10px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    filter: invert(37%) sepia(36%) saturate(465%) hue-rotate(200deg) brightness(90%) contrast(90%);
+}
+
+.cpu-icon { background-image: var(--cpu-url); }
+.videocard-icon { background-image: var(--gpu-url); }
+.motherboard-icon { background-image: var(--motherboard-url); }
+.ram-icon { background-image: var(--ram-url); }
+.powerblock-icon {background-image: var(--powerblock-url); }
+
+.scroll-top {
+  position: fixed;
+  bottom: 20px;
+  right: 30px;
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 20px rgba(44, 62, 80, 0.3);
+  z-index: 1000;
+}
+
+.scroll-top.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+.scroll-top:hover {
+  transform: translateY(-5px) scale(1.1);
+  box-shadow: 0 8px 25px rgba(44, 62, 80, 0.4);
+}
+
+.arrow {
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  display: block;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.2);
+}
+
+@media (max-width: 750px) {
+    .proc3d {
+        width: 75vw;
+        height:  75vw;
+    }
+    .card3d {
+        width: 75vw;
+        height: 75vw;
+    }
+    .mother3d{
+        width: 75vw;
+        height: 75vw;
+    }
+
+    .ram3d{
+        width: 75vw;
+        height: 75vw;
+    }
+
+    .powerblock3d{
+        width: 75vw;
+        height: 75vw;
+    }
+}

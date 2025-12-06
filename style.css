@@ -1,0 +1,332 @@
+:root {
+  --primary-color: #2c3e50;
+  --secondary-color: #4a69bd;
+  --border-radius: 8px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+h1, h2, h3 {
+    color: var(--primary-color);
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 120px;
+    /* height: 100%; */
+}
+body {
+    margin: 0;
+    flex-direction: column;
+    display:flex;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    min-height: 100vh;
+    height: 100%;
+    overflow-y: overlay; 
+    
+}
+
+h1 {
+    text-align: center; 
+}
+p{
+    text-align:justify;
+}
+
+.external-links {
+    display:flex;
+    gap: 20px;
+    justify-content: left;
+    /* margin: 30px 0; */
+}
+
+.ext-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 20px;
+    border-radius: var(--border-radius);
+    text-decoration: none;
+    color: black;
+    background-color: rgba(240, 240, 240, 0.426);
+    background-repeat: no-repeat;
+    font-weight: 500;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.ext-icon {
+    width: 60px;
+    height: 40px;
+    background-position: center;
+    background-size: contain;
+    fill: currentColor;
+}
+
+.wiki-icon {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m15.562 19.478-3.07-7.238q-.258.51-1.652 3.182t-2.068 4.057c-.051.006-.11.009-.17.009-.041 0-.082-.002-.122-.005h.005c-.019.001-.04.001-.062.001-.075 0-.15-.006-.222-.018l.008.001q-.854-2.01-2.662-6.114t-2.704-6.209c-.193-.428-.425-.796-.699-1.128l.007.008c-.315-.396-.669-.741-1.063-1.035l-.015-.011c-.287-.248-.653-.411-1.055-.447l-.007-.001q0-.052-.005-.25t-.005-.282h6.073v.521c-.301.018-.582.077-.846.173l.021-.007c-.275.092-.508.246-.692.447l-.001.001c-.104.103-.168.246-.168.403 0 .096.024.187.066.266l-.002-.003q.271.614 2.255 5.2t2.453 5.626q.32-.635 1.458-2.776t1.364-2.578q-.198-.406-1.313-2.926t-1.416-3.073q-.396-.72-2.094-.74v-.523l5.343.01v.49c-.012 0-.026 0-.04 0-.345 0-.667.096-.942.263l.008-.005q-.349.24-.13.72.344.73.906 1.974t.895 1.953q1.146-2.229 1.802-3.781.25-.573-.103-.826c-.34-.178-.742-.282-1.169-.282-.061 0-.121.002-.181.006h.008c.007-.065.011-.14.011-.216 0-.015 0-.03 0-.045v.002-.25q.666 0 1.776-.005l2.834-.015v.51c-.457.016-.882.142-1.253.351l.014-.007c-.382.203-.697.486-.931.828l-.006.009-2.219 4.604q.135.344 1.328 3.021t1.266 2.854l4.594-10.593c-.103-.271-.282-.494-.511-.648l-.005-.003c-.193-.143-.419-.256-.663-.324l-.015-.004c-.17-.043-.369-.071-.572-.08h-.006v-.524l4.792.042.01.021-.01.458c-.965.014-1.782.633-2.089 1.495l-.005.016q-5.482 12.666-5.824 13.447z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+}
+
+.dns-icon {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 250.085907'%3E%3Cpath fill='%23FF9519' d='M599.0163574,0h62.1160889v218.9015503c0,12.5353851-7.6879883,23.8463593-19.0653076,28.7376556 c-3.9986572,1.5305176-7.9962158,2.446701-11.9927368,2.446701c-7.9951782,0-15.3759155-3.9751129-22.1413574-9.1725006 L400.3692627,91.7186508V250.085907h-62.1161194V31.1842575c0-12.5347443,7.6879883-24.1524963,19.0653076-28.7384224 c11.6855774-4.8916564,23.6772461-0.6114643,33.8247986,6.7260399l207.565979,149.5016174V0H599.0163574z M976.9381714,116.7882462 c-7.0736694-7.0318832-15.6842041-12.840416-24.9091797-16.8149872c-9.5321045-3.9744568-19.987915-6.1145325-30.442627-6.1145325 H755.2281494c-8.9177856,0-15.991394-7.3374557-15.991394-15.8979568c0-8.5603867,7.3807983-15.8978462,15.991394-15.8978462 h197.1091309c17.2200317,0,31.0568848-13.7577782,31.0568848-30.8786659C983.394165,14.0634785,969.557312,0,952.3372803,0 H755.2281494c-10.4558105,0-20.9105225,2.1401134-30.4437256,6.1145754 c-9.2249756,3.9744415-17.8355103,9.4775095-24.90802,16.8150787c-7.0715942,7.0316753-12.9154053,15.5921688-16.9119263,24.7639141 c-3.9986572,9.4777451-6.151001,19.8724174-6.151001,30.2672005s2.1523438,20.789566,6.151001,30.2671967 c3.996521,9.1714249,9.5332642,17.7327805,16.9119263,24.7636108c7.0725098,7.0318756,15.6830444,12.8404083,24.90802,16.815506 c9.5332031,3.9740448,19.987915,6.1146545,30.4437256,6.1146545h166.3582153c8.9177856,0,15.991333,7.0318909,15.991333,15.8972015 c0,8.866394-7.0735474,15.8982849-15.991333,15.8982849H707.87146c-17.2189331,0-31.0579834,13.7576752-31.0579834,30.8782349 s13.8390503,30.8782349,31.0579834,30.8782349h213.7149048c10.4547119,0,20.9105225-2.1384583,30.442627-6.1135712 c9.2249756-3.9750977,17.8355103-9.4785919,24.9091797-16.8144531c7.0714722-7.0318909,12.9142456-15.5921783,16.9118652-24.764679 C997.8475952,192.3023987,1000,181.9086914,1000,171.5139008c0-10.3947754-2.1524048-20.789566-6.1499634-30.2670898 C989.852417,132.3804321,984.3168335,123.8201447,976.9381714,116.7882462z M323.4936829,125.0434952 c0,69.0934067-56.2733154,125.0424118-125.7702179,125.0424118H51.0455246H22.7551727H0V125.0434952V0h197.723465 C267.2203674,0,323.4936829,55.948391,323.4936829,125.0434952z M260.7632446,125.0434952 c0-16.8155289-6.4582367-32.407692-18.4499054-44.331192c-11.9927521-11.9233856-27.6758881-18.3435974-44.5898743-18.3435974 H62.4230576v62.6747894v62.6737289h134.9932251c16.9129181,0,32.594986-6.4196777,44.5888214-18.3439178 C254.3050079,157.450119,260.7632446,141.8579559,260.7632446,125.0434952z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+}
+
+.ext-link:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+.intro-section {
+    position: relative;
+    background: url('images/intro-image.webp') center/cover no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding: 20px;
+    color: white;
+    min-height: 100vh; 
+}
+.intro-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5); 
+    z-index: 1; 
+}
+
+.intro-content {
+    position: relative;
+    z-index: 2; 
+    margin-left: 10%; 
+    margin-right: 10%; 
+    border-radius: 10px;
+}
+
+.p-footer{
+    margin-left: 10%; 
+    margin-right: 10%; 
+    text-align:center;
+}
+li{
+    text-align:justify;
+}
+
+.fixed-header {
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 120px;
+   
+    color: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    z-index: 1000;
+}   
+.nav-container {
+    max-width: auto;
+    height: 100%;
+    display: flex;
+    height: 12  vh;
+    background: linear-gradient(to right, var(--primary-color), var(--secondary-color));
+    justify-content: left;
+    align-items: center;
+    padding: 0 20px;
+}
+.nav-brand {
+    flex-shrink: 0;
+}
+.site-title a {
+    color: white;
+    text-decoration: none;
+}
+.nav-container input {
+    appearance: none;
+    position: absolute;
+    opacity: 0;
+}
+.nav-container label {  
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    padding: 5px;
+    width: 30px;
+    height: 30px;
+    justify-content: center;
+    align-items: center;
+}
+.menu-icon {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background: white;
+    margin: 3px 0;
+    transition: 0.3s;
+    border-radius: 2px;
+}
+.nav-container input:checked ~ label .menu-icon:nth-child(1) {
+    transform: rotate(-45deg) translate(0, 9px);
+}
+
+.nav-container input:checked ~ label .menu-icon:nth-child(2) {
+    opacity: 0;
+}
+
+.nav-container input:checked ~ label .menu-icon:nth-child(3) {
+    transform: rotate(45deg) translate(0px, -9px);
+}
+
+.nav-container input:focus-visible ~ label {
+    outline: 2px solid red;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 20px;
+    flex: 1;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.nav-menu a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.nav-menu a:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.sticky-footer {
+    background-color: #333;
+    color: white;
+    padding: 5px;
+    text-align: center;
+    margin-top: auto;
+}
+
+.sticky-footer a{
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.sticky-footer a:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.sticky-footer a:hover {
+    background-color: rgb(89, 89, 89);
+}
+
+.external-links:visited{
+    color:black;
+}
+.site-images{
+    margin-left: 10%; 
+    width: 50%
+}
+
+
+
+@media (max-width: 1000px) {
+    .nav-menu {
+        display: flex;
+        position: absolute;
+        justify-content: flex-start;
+        align-items: flex-start;
+        top: -500%; 
+        left: 0;
+        width: 100%;
+        background: linear-gradient(to right, var(--primary-color), var(--secondary-color));
+        flex-direction: column;
+        padding: 2rem;
+        transition: 0.3s;
+        z-index: -2;
+        overflow-y: auto; /* ← Добавь это */
+        max-height: 70vh; /* ← И это */
+    }
+    
+    .nav-container {
+        justify-content: space-between;
+        position: relative; 
+        height: 100%; 
+        
+    }
+    .nav-brand {
+        z-index: 1001;
+    }
+    
+    .fixed-header {
+        position: sticky; 
+        overflow: visible; 
+        z-index: 1000;
+    }
+
+    .nav-container input:checked ~ .nav-menu {
+        top: 100%; 
+    }
+    
+    .nav-container label {  
+        display: flex;
+        position: relative;
+        z-index: 1001;
+    }
+}
+
+@media (max-width: 450px) {
+    .nav-menu {
+        display: flex;
+        position: absolute;
+        justify-content: flex-start;
+        align-items: flex-start;
+        top: -500%; 
+        left: 0;
+        width: 100%;
+        background: linear-gradient(to right, var(--primary-color), var(--secondary-color));
+        flex-direction: column;
+        padding: 2rem;
+        transition: 0.3s;
+        z-index: -2;
+    }
+    
+    .nav-container {
+        justify-content: space-between;
+        position: relative; 
+        height: 100%; 
+        
+    }
+    .nav-brand {
+        z-index: 1001;
+    }
+    
+    .fixed-header {
+        position: sticky; 
+        overflow: visible; 
+        z-index: 1000;
+    }
+
+    .nav-container input:checked ~ .nav-menu {
+        top: 100%; 
+    }
+    
+    .nav-container label {  
+        display: flex;
+        position: relative;
+        z-index: 1001;
+    }
+
+    .site-title h2 {
+        font-size: 18px;
+    }
+}
+
+

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title>Компьютерные комплектующие</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="stylesheet" type="text/css" href="style-support.css">
+    <script src="script.js"></script>
+    <link rel="icon" type="image/png" href="res/favicon48.png" sizes="48x48">
+</head>
+<body>
+    <header class="fixed-header">
+            <div class="nav-container">
+                <div class = "nav-brand">
+                    <div class="site-title"><h2><a href= "/index.html">Компьютерные комплектующие</a><h2></div>
+                </div>
+
+                <input type="checkbox" id="header">
+                <label for="header">
+                    <span class="menu-icon"></span>
+                    <span class="menu-icon"></span>
+                    <span class="menu-icon"></span>
+                </label>
+            <nav class="nav-menu">
+                <a href="index.html">О сайте</a>
+                <a href="components.html">Комплектующие</a>
+                <a href="configurator.html">Конфигуратор</a>
+                <a href="contacts.html">Контакты</a>
+                <a href="support.html">Помощь</a>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section id="support" class="support-section">
+            <form class="support-form" onsubmit="handleSubmit(event)">
+                <h2 class="form-title">Форма обратной связи</h2>
+                <p class="form-intro"></p>
+                <div class="form-group">
+                    <label for="name">Имя <span class="required">*</span></label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email <span class="required">*</span></label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="topic">Тема обращения <span class="required">*</span></label>
+                    <select id="topic" name="topic" required>
+                        <option value="">Выберите тему</option>
+                        <option value="technical">Проблемы с сайтом</option>
+                        <option value="sales">Вопрос по сборке</option>
+                        <option value="other">Другое</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Сообщение <span class="required">*</span></label>
+                    <textarea id="message" name="message" placeholder="Опишите вашу проблему или вопрос..." required></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="priority">Приоритет</label>
+                    <select id="priority" name="priority">
+                        <option value="low">Низкий</option>
+                        <option value="medium" selected>Средний</option>
+                        <option value="high">Высокий</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <button type="submit" class="submit-btn">Отправить сообщение</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="sticky-footer">
+        <p class = "p-footer">© 2025 Компьютерные комплектующие</p>
+    </footer>
+
+    <script>
+        function handleSubmit(event) {
+            event.preventDefault(); 
+            alert('Сообщение отправлено! Мы свяжемся с вами в ближайшее время.');
+            event.target.reset();
+        }
+    </script>
+</body>
+</html>

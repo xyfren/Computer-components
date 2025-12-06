@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <title>Компьютерные комплектующие</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="stylesheet" type="text/css" href="style-components.css">
+    <link rel="icon" type="image/png" href="res/favicon48.png" sizes="48x48">
+    <script src="script.js"></script>
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+</head>
+
+<body>
+    <header class="fixed-header">
+            <div class="nav-container">
+                <div class = "nav-brand">
+                    <div class="site-title"><h2><a href= "/index.html">Компьютерные комплектующие</a><h2></div>
+                </div>
+                <input type="checkbox" id="header">
+                <label for="header">
+                    <span class="menu-icon"></span>
+                    <span class="menu-icon"></span>
+                    <span class="menu-icon"></span>
+                </label>
+            <nav class="nav-menu">
+                <a href="index.html">О сайте</a>
+                <a href="components.html">Комплектующие</a>
+                <a href="configurator.html">Конфигуратор</a>
+                <a href="contacts.html">Контакты</a>
+                <a href="support.html">Помощь</a>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <div class="component-buttons">
+            <a href="#processor" class="component-btn">
+                <div class="icon cpu-icon"></div>
+            </a>
+            <a href="#videocard" class="component-btn">
+                <div class="icon videocard-icon"></div>
+            </a>
+            <a href="#motherboard" class="component-btn">
+                <div class="icon motherboard-icon"></div>
+            </a>
+            <a href="#ram" class="component-btn">
+                <div class="icon ram-icon"></div>
+            </a>
+            <a href="#powerblock" class="component-btn">
+                <div class="icon powerblock-icon"></div>
+            </a>
+        </div>
+        <section id="processor" class="component-section">
+            <div class="cpu-bg" id="processor-bg">
+                <!-- <div class="bg-element bg-element-1"></div> -->
+                <div class="bg-cpu bg-cpu-2"></div>
+                <div class="bg-cpu bg-cpu-3"></div>
+            </div>
+            <div class = "cpu-content">
+                <h2>Процессор </h2>
+                <!-- 3D-модель процессора с использованием фреймворка model-viewer -->
+                <model-viewer
+                        class="proc3d" 
+                        src="obj/proc.glb"
+                        ar 
+                        ar-modes="webxr scene-viewer quick-look" 
+                        camera-controls 
+                        poster="poster.webp" 
+                        disable-zoom
+                        disable-pan
+                        touch-action="none"
+                        shadow-intensity="1" 
+                        auto-rotate 
+                        camera-orbit="325.9deg 82.05deg 12.23m" 
+                        field-of-view="30deg"
+                        interaction-policy="allow-when-focused">
+                </model-viewer>
+
+                <h3>Ключевые характеристики для выбора</h3>
+                <p>При выборе процессора обращайте внимание на следующие параметры:</p>
+                <ul>
+                    <li><p1><strong>Количество ядер</strong> — от 2-4 для офисных задач до 16-24 для профессиональной работы</p1></li>
+                    <li><p1><strong>Количество потоков</strong> — технология Hyper-Threading увеличивает многозадачность</p1></li>
+                    <li><p1><strong>Базовая тактовая частота</strong> — от 2.5 ГГц до 4.0 ГГц для стандартной работы</p1></li>
+                    <li><p1><strong>Турбо-частота</strong> — максимальная частота под нагрузкой (до 5.8 ГГц в топовых моделях)</p1></li>
+                    <li><p1><strong>Кэш-память L3</strong> — от 8 МБ до 128 МБ, влияет на скорость обработки данных</p1></li>
+                    <li><p1><strong>Техпроцесс</strong> — 7нм, 5нм, 3нм (чем меньше, тем эффективнее)</p1></li>
+                    <li><p1><strong>TDP (тепловыделение)</strong> — от 35 Вт до 250 Вт, определяет требования к охлаждению</p1></li>
+                    <li><p1><strong>Сокет</strong> — LGA 1700, AM5, AM4 (должен соответствовать материнской плате)</p1></li>
+                    <li><p1><strong>Встроенная графика</strong> — наличие iGPU может сэкономить на видеокарте</p1></li>
+                    <li><p1><strong>Поддержка памяти</strong> — DDR4/DDR5, максимальная частота ОЗУ</p1></li>
+                </ul>
+                
+                <h3>Рекомендации по выбору</h3>
+                <ul>
+                    <li><p1><strong>Для офиса и учебы:</strong> 4-6 ядер, частота 3.0-4.0 ГГц, с интегрированной графикой</p1></li>
+                    <li><p1><strong>Для игр:</strong> 6-8 ядер, высокая тактовая частота (4.5+ ГГц), большой кэш L3</p1></li>
+                    <li><p1><strong>Для стриминга и монтажа:</strong> 12-16 ядер, поддержка многопоточности</p1></li>
+                    <li><p1><strong>Для профессиональной работы:</strong> 16-24 ядра, максимальный кэш и поддержка ECC-памяти</p1></li>
+                </ul>
+
+                <h3>При покупке также советуем обратить внимание:</h3>
+                <ul>
+                    <li><p1>Совместимость с сокетом материнской платы</p1></li>
+                    <li><p1>Наличие штатного кулера в комплекте (боксовые версии)</p1></li>
+                    <li><p1>Поколение процессора (более новые обычно эффективнее)</p1></li>
+                    <li><p1>Возможность разгона (серии K у Intel, X у AMD)</p1></li>
+                    <li><p1>Гарантия и условия возврата</p1></li>
+                </ul>
+                <h3>Ссылки</h3>
+                <div class="external-links">
+                    <a class="ext-link wiki" href="https://ru.wikipedia.org/wiki/Центральный_процессор" target="_blank">
+                        <span class="ext-icon wiki-icon"></span>
+                    </a>
+                    <a class="ext-link dns" href="https://www.dns-shop.ru/catalog/88f4ff1d39dee00e/osnovnye-komplektuyushhie-dlya-pk/" target="_blank">
+                        <span class="ext-icon dns-icon"></span>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <section id="videocard" class="component-section">
+            <h2>Видеокарта</h2>
+
+            <div class="gpu-bg" id="processor-bg">
+                <!-- <div class="bg-element bg-element-1"></div> -->
+                <div class="bg-gpu bg-gpu-2"></div>
+                <div class="bg-gpu bg-gpu-3"></div>
+            </div>
+
+            <model-viewer class = "card3d" src="obj/3080Ti.glb"  ar 
+                    ar-modes="webxr scene-viewer quick-look" 
+                    camera-controls 
+                    poster="poster.webp" 
+                    disable-zoom
+                    disable-pan
+                    touch-action="none"
+                    shadow-intensity="1" 
+                    auto-rotate 
+                    camera-orbit="325.9deg 82.05deg 12.23m" 
+                    field-of-view="30deg"
+                    interaction-policy="allow-when-focused">
+            </model-viewer>
+            
+            <h3>Ключевые характеристики для выбора</h3>
+            <p>При выборе видеокарты обращайте внимание на следующие параметры:</p>
+            <ul>
+                <li><p1><strong>Графический процессор (GPU)</strong> — архитектура (Ada Lovelace, RDNA 3) и количество ядер</p1></li>
+                <li><p1><strong>Тактовая частота GPU</strong> — базовая (1500-2000 МГц) и бустовая (2000-2800 МГц)</p1></li>
+                <li><p1><strong>Объем видеопамяти</strong> — 8 ГБ для FullHD, 12-16 ГБ для 2K, 16-24 ГБ для 4K</p1></li>
+                <li><p1><strong>Тип видеопамяти</strong> — GDDR6, GDDR6X, GDDR7 (влияет на скорость)</p1></li>
+                <li><p1><strong>Ширина шины памяти</strong> — 128-384 бит (чем шире, тем выше пропускная способность)</p1></li>
+                <li><p1><strong>Пропускная способность памяти</strong> — 300-1000 ГБ/с</p1></li>
+                <li><p1><strong>Вычислительные блоки</strong> — CUDA-ядра (NVIDIA), Stream Processors (AMD)</p1></li>
+                <li><p1><strong>RT-ядра</strong> — для трассировки лучей в играх</p1></li>
+                <li><p1><strong>Тензорные ядра</strong> — для технологий DLSS/FSR</p1></li>
+                <li><p1><strong>TDP и требования к питанию</strong> — 150-600 Вт, разъемы 6-pin/8-pin</p1></li>
+                <li><p1><strong>Система охлаждения</strong> — количество вентиляторов, тепловые трубки, радиатор</p1></li>
+                <li><p1><strong>Разъемы подключения</strong> — HDMI 2.1, DisplayPort 1.4/2.0</p1></li>
+                <li><p1><strong>Габариты карты</strong> — длина, толщина (количество слотов)</p1></li>
+            </ul>
+            
+            <h3>Рекомендации по выбору</h3>
+            <ul>
+                <li><p1><strong>Для офиса и мультимедиа:</strong> интегрированная графика или бюджетные модели 4-6 ГБ</p1></li>
+                <li><p1><strong>Для игр в FullHD:</strong> 8 ГБ GDDR6, шина 128-192 бит</p1></li>
+                <li><p1><strong>Для игр в 2K:</strong> 12-16 ГБ GDDR6/X, шина 256 бит</p1></li>
+                <li><p1><strong>Для 4K и профессиональной работы:</strong> 16-24 ГБ, шина 384 бит</p1></li>
+                <li><p1><strong>Для стриминга:</strong> модели с улучшенным энкодером (NVENC)</p1></li>
+            </ul>
+
+            <h3>Проверка при покупке</h3>
+            <ul>
+                <li><p1>Соответствие мощности блока питания</p1></li>
+                <li><p1>Совместимость с размерами корпуса</p1></li>
+                <li><p1>Наличие всех необходимых разъемов питания</p1></li>
+                <li><p1>Репутация производителя системы охлаждения</p1></li>
+                <li><p1>Наличие гарантии и возможность возврата</p1></li>
+            </ul>
+            <h3>Ссылки</h3>
+                <div class="external-links">
+                        <a class="ext-link wiki" href="https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D0%B4%D0%B5%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D0%B0" target="_blank">
+                        <span class="ext-icon wiki-icon"></span>
+                    </a>
+                    <a class="ext-link dns" href="https://www.dns-shop.ru/catalog/88f4ff1d39dee00e/osnovnye-komplektuyushhie-dlya-pk/" target="_blank">
+                        <span class="ext-icon dns-icon"></span>
+                    </a>
+                </div>
+        </section>
+        
+        <section id="motherboard" class="component-section">
+            <h2>Материнская плата</h2>
+
+            <div class="mother-bg" id="mother-bg">
+                <!-- <div class="bg-element bg-element-1"></div> -->
+                <div class="bg-mother bg-mother-2"></div>
+                <div class="bg-mother bg-mother-3"></div>
+            </div>
+
+            <model-viewer class = "mother3d" src="obj/motherboard.glb"  ar 
+                    ar-modes="webxr scene-viewer quick-look" 
+                    camera-controls 
+                    poster="poster.webp" 
+                    disable-zoom
+                    disable-pan
+                    touch-action="none"
+                    shadow-intensity="1" 
+                    auto-rotate 
+                    camera-orbit="325.9deg 82.05deg 12.23m" 
+                    field-of-view="30deg"
+                    interaction-policy="allow-when-focused">
+            </model-viewer>
+            <h4>Материнская плата - основа совместимости</h4>
+            <h3>Определение</h3>
+            <p>Материнская плата — это центральный узел, к которому подключаются все остальные компоненты. От неё зависит совместимость процессора, оперативной памяти, накопителей и возможности будущего апгрейда.</p>
+            
+            <h3>На что обратить внимание:</h3>
+            <ul>
+                <li><strong>Сокет процессора</strong> — должен совпадать с тем, что использует ваш CPU (AM5, LGA1700 и т.д.).</li>
+                <li><strong>Чипсет</strong> — определяет функциональность: разгон, количество линий PCIe, поддержку технологий.</li>
+                <li><strong>Форм-фактор</strong> — ATX / microATX / Mini-ITX, влияет на размеры корпуса.</li>
+                <li><strong>Поддержка памяти</strong> — тип (DDR4/DDR5), максимальная частота, количество слотов.</li>
+                <li><strong>Слоты расширения</strong> — M.2 для SSD, PCIe для видеокарты и других устройств.</li>
+            </ul>
+
+            <h3>Советы:</h3>
+            <ul>
+                <li>Выбирайте плату уровня «средний» или выше — это обеспечит стабильность и запас по апгрейду.</li>
+                <li>Для мощных процессоров важна плата с хорошей системой питания (VRM).</li>
+            </ul>
+
+             <h3>Ссылки</h3>
+                <div class="external-links">
+                    <a class="ext-link wiki" href="https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D0%BB%D0%B0%D1%82%D0%B0" target="_blank">
+                        <span class="ext-icon wiki-icon"></span>
+                    </a>
+                    <a class="ext-link dns" href="https://www.dns-shop.ru/catalog/88f4ff1d39dee00e/osnovnye-komplektuyushhie-dlya-pk/" target="_blank">
+                        <span class="ext-icon dns-icon"></span>
+                    </a>
+                </div>
+        </section>
+        
+        <section id="ram" class="component-section">
+            <h2>Оперативная память</h2>
+
+            <div class="ram-bg" id="ram-bg">
+                <!-- <div class="bg-element bg-element-1"></div> -->
+                <div class="bg-ram bg-ram-2"></div>
+                <div class="bg-ram bg-ram-3"></div>
+            </div>
+
+            <model-viewer class = "ram3d" src="obj/ram.glb"  ar 
+                    ar-modes="webxr scene-viewer quick-look" 
+                    camera-controls 
+                    poster="poster.webp" 
+                    disable-zoom
+                    disable-pan
+                    touch-action="none"
+                    shadow-intensity="1" 
+                    auto-rotate 
+                    camera-orbit="325.9deg 82.05deg 12.23m" 
+                    field-of-view="30deg"
+                    interaction-policy="allow-when-focused">
+            </model-viewer>
+            <h4>Оперативная память — скорость работы системы</h4>
+            <h3>Определение</h3>
+            <p>Оперативная память влияет на скорость реакции компьютера в играх, программах и многозадачности. Даже мощный ПК будет тормозить, если ОЗУ недостаточно.</p>
+
+            <h3>Как выбирать:</h3>
+            <ul>
+                <li><strong>Объём:</strong> 8 ГБ — минимум; 16 ГБ — оптимально; 32 ГБ — для профессиональных задач.</li>
+                <li><strong>Тип:</strong> DDR4 или DDR5 — должен совпадать с материнской платой.</li>
+                <li><strong>Частота:</strong> DDR4 от 3000 МГц, DDR5 от 5200 МГц.</li>
+                <li><strong>Количество модулей:</strong> предпочтительно 2 для двухканального режима.</li>
+            </ul>
+
+            <h3>Совет:</h3>
+            <ul>
+                <li>Для игр оптимально выбирать 16–32 ГБ с максимально возможной частотой.</li>
+            </ul>
+            <h3>Ссылки</h3>
+                <div class="external-links">
+                        <a class="ext-link wiki" href="https://ru.wikipedia.org/wiki/%D0%9E%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D1%8C" target="_blank">
+                        <span class="ext-icon wiki-icon"></span>
+                    </a>
+                    <a class="ext-link dns" href="https://www.dns-shop.ru/catalog/88f4ff1d39dee00e/osnovnye-komplektuyushhie-dlya-pk/" target="_blank">
+                        <span class="ext-icon dns-icon"></span>
+                    </a>
+                </div>
+        </section>
+        
+        <section id="powerblock" class="component-section">
+            <h2>Блок питания</h2>
+            
+            <div class="power-bg" id="power-bg">
+                <!-- <div class="bg-element bg-element-1"></div> -->
+                <div class="bg-power bg-power-2"></div>
+                <div class="bg-power bg-power-3"></div>
+            </div>
+
+            <model-viewer class = "powerblock3d" src="obj/powerblock.glb"  ar 
+                    ar-modes="webxr scene-viewer quick-look" 
+                    camera-controls 
+                    poster="poster.webp" 
+                    disable-zoom
+                    disable-pan
+                    touch-action="none"
+                    shadow-intensity="1" 
+                    auto-rotate 
+                    camera-orbit="325.9deg 82.05deg 12.23m" 
+                    field-of-view="30deg"
+                    interaction-policy="allow-when-focused">
+            </model-viewer>
+            <h4>Блок питания — стабильность и безопасность</h4>
+            <h3>Определение</h3>
+            <p>Блок питания отвечает за надёжное питание всех комплектующих. Экономия на нём может привести к поломке дорогостоящих частей ПК.</p>
+
+            <h3>Как выбирать:</h3>
+            <ul>
+                <li><strong>Мощность:</strong> 450 Вт — офисный ПК, 550–750 Вт — игровой, 850+ Вт — с топовой видеокартой.</li>
+                <li><strong>Сертификация:</strong> 80 PLUS Bronze, Gold, Platinum.</li>
+                <li><strong>Защиты:</strong> обязательны OVP, OCP, OPP, SCP.</li>
+                <li><strong>Кабели:</strong> модульный БП облегчает сборку.</li>
+            </ul>
+
+            <h3>Совет:</h3>
+            <ul>
+                <li>Берите блок питания с запасом мощности 20–30%.</li>
+                <li>Никогда не экономьте на блоке питания!</li>
+            </ul>
+            <h3>Ссылки</h3>
+                <div class="external-links">
+                        <a class="ext-link wiki" href="https://ru.wikipedia.org/wiki/%D0%91%D0%BB%D0%BE%D0%BA_%D0%BF%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D1%8F_%D0%BA%D0%BE%D0%BC%D0%BF%D1%8C%D1%8E%D1%82%D0%B5%D1%80%D0%B0" target="_blank">
+                        <span class="ext-icon wiki-icon"></span>
+                    </a>
+                    <a class="ext-link dns" href="https://www.dns-shop.ru/catalog/88f4ff1d39dee00e/osnovnye-komplektuyushhie-dlya-pk/" target="_blank">
+                        <span class="ext-icon dns-icon"></span>
+                    </a>
+                </div>
+        </section>
+    </main>
+
+    <button class="scroll-top" id="scrollTopBtn"> <span class="arrow">↑</span></button>
+
+    <footer class="sticky-footer">
+        <p class = "p-footer">© 2025 Компьютерные комплектующие</p>
+    </footer>
+
+</body>
+<script>
+    const scrollBtn = document.getElementById('scrollTopBtn');
+
+    window.addEventListener('scroll', () => {
+    if (window.pageYOffset > 300) {
+        scrollBtn.classList.add('show');
+    } else {
+        scrollBtn.classList.remove('show');
+    }
+    });
+
+    scrollBtn.addEventListener('click', () => {
+    window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+    });
+    });
+   
+</script>
+</html>
